@@ -25,3 +25,6 @@
 
 `docker run -it --mount src="$(pwd)",target=/test_container,type=bind test_image`
 
+7. Gently escape from attached container
+
+`<ctrl>+P <ctrl>+Q`
